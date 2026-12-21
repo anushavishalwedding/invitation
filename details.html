@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261221-burgundy-gold">
+  <link rel="stylesheet" href="style.css?v=20261221-card-only-colors">
   <script src="script.js?v=20261221-separate-details" defer></script>
 </head>
 <body class="details-page">
@@ -41,35 +41,10 @@
   </header>
 
   <main tabindex="-1">
-    <section class="schedule section" id="schedule" aria-labelledby="scheduleTitle">
-      <div class="shell schedule__inner">
-        <p class="eyebrow eyebrow--center">The day we say yes</p>
-        <h2 class="section-title section-title--center" id="scheduleTitle">Wedding Schedule</h2>
-        <ol class="schedule__events">
-          <li>
-            <h3>Wedding Ceremony</h3>
-            <p class="schedule__when"><time datetime="2027-02-28">Sunday, 28 February 2027</time> · Muhurtham at 10:05 AM</p>
-            <p>Goli Temple</p>
-          </li>
-          <li>
-            <h3>Groom's House Ceremony</h3>
-            <p class="schedule__when"><time datetime="2027-02-28">Sunday, 28 February 2027</time> · Muhurta</p>
-            <p>Groom's House, Kangod</p>
-          </li>
-          <li>
-            <h3>Reception</h3>
-            <p class="schedule__when"><time datetime="2027-03-07">Sunday, 7 March 2027</time> · 11:30 AM onwards</p>
-            <p>Havyaka Mahasabha, Bangalore</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
     <section class="events section details-celebrations" id="celebrations" aria-labelledby="celebrationsTitle">
       <div class="shell">
-        <p class="eyebrow eyebrow--center">Together with our families</p>
         <h2 class="section-title section-title--center" id="celebrationsTitle">Our Wedding Celebrations</h2>
-        <p class="section-intro">Your presence and blessings will make each celebration even more special.</p>
+        <p class="section-intro">Your presence and blessings will make our celebration even more special.</p>
 
         <ol class="timeline">
           <li class="timeline__item">
@@ -89,9 +64,8 @@
             <span class="timeline__marker" aria-hidden="true">02</span>
             <article class="event-card">
               <p class="event-card__eyebrow">A family celebration</p>
-              <h3>Groom's House Ceremony</h3>
+              <h3>Vadhu Pravesha</h3>
               <p class="event-card__date"><time datetime="2027-02-28">Sunday, 28 February 2027</time></p>
-              <p class="event-card__time">Muhurta</p>
               <p class="event-card__venue">Kangod, Sirsi</p>
               <div class="event-card__actions">
                 <a class="button button--outline" href="https://www.google.com/maps/search/?api=1&amp;query=Kangod+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer">Find the venue</a>
@@ -115,19 +89,29 @@
       </div>
     </section>
 
-    <section class="thank-you section" aria-labelledby="thankYouTitle">
-      <div class="shell thank-you__inner">
-        <p class="eyebrow eyebrow--center">With love and gratitude</p>
-        <h2 id="thankYouTitle">Thank you</h2>
-        <span class="ornament" aria-hidden="true">❧</span>
-        <p>We look forward to welcoming you and celebrating our special moments together.</p>
-        <p class="thank-you__names">Anusha <i>&amp;</i> Vishal</p>
+    <section class="schedule section" id="schedule" aria-labelledby="scheduleTitle">
+      <div class="shell schedule__inner">
+        <p class="eyebrow eyebrow--center"></p>
+        <h2 class="section-title section-title--center" id="scheduleTitle">Wedding Schedule</h2>
+        <ol class="schedule__events">
+          <li>
+            <h3>Wedding Ceremony</h3>
+            <p class="schedule__when"><time datetime="2027-02-28">Sunday, 28 February 2027</time> · Muhurtham at 10:05 AM</p>
+            <p>Goli Temple</p>
+          </li>
+          <li>
+            <h3>Vadhu Pravesha</h3>
+            <p class="schedule__when"><time datetime="2027-02-28">Sunday, 28 February 2027</time></p>
+            <p>Kangod, Sirsi</p>
+          </li>
+          <li>
+            <h3>Reception</h3>
+            <p class="schedule__when"><time datetime="2027-03-07">Sunday, 7 March 2027</time> · 11:30 AM onwards</p>
+            <p>Havyaka Mahasabha, Bangalore</p>
+          </li>
+        </ol>
       </div>
     </section>
-  </main>
 
-  <audio id="backgroundMusic" src="assets/wedding-music.mp3" preload="none" loop></audio>
-  <p class="live-status" id="liveStatus" role="status" aria-live="polite"></p>
-  <p class="copyright">ANUSHA &amp; VISHAL · WITH LOVE</p>
 </body>
 </html>
